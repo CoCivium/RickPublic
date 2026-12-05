@@ -1,0 +1,10 @@
+title: RickPublic (mirror)
+description: Owner-maintained, agent-readable mirror of Rick Ballard's RickPublic essays. Canonical copies live on Substack.
+url: https://cocivium.github.io
+baseurl: /RickPublic
+plugins: [jekyll-seo-tag, jekyll-sitemap]
+exclude: [raw, tools, receipts.jsonl, last-run.log, index.json]
+include: [llms.txt]
+defaults:
+  - scope: { path: posts }
+    values: { layout: default }

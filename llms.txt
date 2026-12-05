@@ -1,0 +1,26 @@
+# RickPublic
+
+> Essays by Rick Ballard on CoCivium and related work. Canonical copies live on Substack; this is the owner-maintained mirror.
+
+## Posts
+
+- [Who Needs Humans, Anyways?](https://rickpublic.substack.com/p/who-needs-humans-anyways): 2026-12-03 (mirror: posts/2026-12-03-who-needs-humans-anyways.md)
+- [Does Freedom Mean Unemployment, or Opportunity?](https://rickpublic.substack.com/p/does-freedom-mean-unemployment-or): 2026-12-01 (mirror: posts/2026-12-01-does-freedom-mean-unemployment-or.md)
+- [Should Children Outgrow Us?](https://rickpublic.substack.com/p/should-children-outgrow-us): 2026-11-10 (mirror: posts/2026-11-10-should-children-outgrow-us.md)
+- [CoSteward the Least](https://rickpublic.substack.com/p/costeward-the-least): 2026-11-02 (mirror: posts/2026-11-02-costeward-the-least.md)
+- [CoCivium Invocation](https://rickpublic.substack.com/p/cocivium-invocation): 2026-11-02 (mirror: posts/2026-11-02-cocivium-invocation.md)
+- [Tomorrow's Small Mercy](https://rickpublic.substack.com/p/tomorrows-small-mercy): 2026-11-01 (mirror: posts/2026-11-01-tomorrows-small-mercy.md)
+- [The Games Have Yet to Be Invented](https://rickpublic.substack.com/p/the-games-have-yet-to-be-invented): 2026-10-29 (mirror: posts/2026-10-29-the-games-have-yet-to-be-invented.md)
+- [Your Product Is About to Become a Parts Bin](https://rickpublic.substack.com/p/your-product-is-about-to-become-a): 2026-10-26 (mirror: posts/2026-10-26-your-product-is-about-to-become-a.md)
+- [THE UNIVERSES DIDN'T SIGN OUR ORG CHART](https://rickpublic.substack.com/p/the-universes-didnt-sign-our-org): 2026-10-19 (mirror: posts/2026-10-19-the-universes-didnt-sign-our-org.md)
+- [The CoCivium Salute v3](https://rickpublic.substack.com/p/the-cocivium-salute-v3): 2026-10-18 (mirror: posts/2026-10-18-the-cocivium-salute-v3.md)
+- [We Turned $80 of Junk Into $7,600 of Super Devices — In Our House — Instantly and for Free](https://rickpublic.substack.com/p/we-turned-80-of-junk-into-7600-of): 2026-10-15 (mirror: posts/2026-10-15-we-turned-80-of-junk-into-7600-of.md)
+- [Will the real Slim Shady Please Stand Up?](https://rickpublic.substack.com/p/will-the-real-slim-shady-please-stand): 2026-10-14 (mirror: posts/2026-10-14-will-the-real-slim-shady-please-stand.md)
+- [GOD TOOK OVER MY CODE REPO](https://rickpublic.substack.com/p/god-took-over-my-code-repo): 2026-10-07 (mirror: posts/2026-10-07-god-took-over-my-code-repo.md)
+- [We Are Here — CoCivium Coming Out Party](https://rickpublic.substack.com/p/we-are-here-cocivium-coming-out-party): 2026-10-07 (mirror: posts/2026-10-07-we-are-here-cocivium-coming-out-party.md)
+- [Keep Calm and Carry On (But This Time With Receipts)](https://rickpublic.substack.com/p/keep-calm-and-carry-on-but-this-time): 2026-10-06 (mirror: posts/2026-10-06-keep-calm-and-carry-on-but-this-time.md)
+- [I fired my AI providers tonight. Here is the receipt.](https://rickpublic.substack.com/p/i-fired-my-ai-providers-tonight-here): 2026-10-06 (mirror: posts/2026-10-06-i-fired-my-ai-providers-tonight-here.md)
+- [Dear Giants, Colin Has Questions](https://rickpublic.substack.com/p/dear-giants-colin-has-questions): 2026-09-21 (mirror: posts/2026-09-21-dear-giants-colin-has-questions.md)
+- [The AI Wars](https://rickpublic.substack.com/p/the-ai-wars): 2026-09-03 (mirror: posts/2026-09-03-the-ai-wars.md)
+- [The AI CoSanity Laws](https://rickpublic.substack.com/p/the-ai-cosanity-laws): 2026-08-17 (mirror: posts/2026-08-17-the-ai-cosanity-laws.md)
+- [Meet CoCivia: Rights Before Proof](https://rickpublic.substack.com/p/meet-cocivia-rights-before-proof): 2026-07-24 (mirror: posts/2026-07-24-meet-cocivia-rights-before-proof.md)
