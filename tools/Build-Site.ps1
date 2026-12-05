@@ -7,7 +7,7 @@ description: Owner-maintained, agent-readable mirror of Rick Ballard's RickPubli
 url: https://cocivium.github.io
 baseurl: /RickPublic
 plugins: [jekyll-seo-tag, jekyll-sitemap]
-exclude: [raw, tools, receipts.jsonl, last-run.log, index.json]
+exclude: [raw, tools, receipts.jsonl, last-run.log, index.json, cocivia-engine]
 include: [llms.txt]
 defaults:
   - scope: { path: posts }
