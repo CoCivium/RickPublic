@@ -3,9 +3,9 @@ title: "Will the real Slim Shady Please Stand Up?"
 date: "2026-10-14"
 canonical_url: "https://rickpublic.substack.com/p/will-the-real-slim-shady-please-stand"
 source: "substack-rss"
-sha256: "22a8c7df96062b837ab7b28b354e3a887ec8ea04763936fc96e4a023b7511fbb"
+sha256: "8c70ea639f13c9937bd86668f8886636c88578ff61dfa0a1b73ca0e0e6c9c16d"
 author: "RickPublic"
-synced: "2026-12-05T14:11:35"
+synced: "2026-12-05T20:41:49"
 ---
 
 # Will the real Slim Shady Please Stand Up?

@@ -1,4 +1,14 @@
 {
+ "what-if-your-words-could-help-fix": {
+  "title": "What If Your Words Could Help Fix the World?",
+  "date": "2026-12-05",
+  "url": "https://rickpublic.substack.com/p/what-if-your-words-could-help-fix",
+  "sha256": "61e52e17c89b5f158b3eb9f1f31a30b1b885035bb2f7b0d4fe7bea390da16531",
+  "file": "posts/2026-12-05-what-if-your-words-could-help-fix.md",
+  "revisions": [
+   "61e52e17c89b5f15"
+  ]
+ },
  "who-needs-humans-anyways": {
   "title": "Who Needs Humans, Anyways?",
   "date": "2026-12-03",
@@ -113,10 +123,11 @@
   "title": "Will the real Slim Shady Please Stand Up?",
   "date": "2026-10-14",
   "url": "https://rickpublic.substack.com/p/will-the-real-slim-shady-please-stand",
-  "sha256": "22a8c7df96062b837ab7b28b354e3a887ec8ea04763936fc96e4a023b7511fbb",
+  "sha256": "8c70ea639f13c9937bd86668f8886636c88578ff61dfa0a1b73ca0e0e6c9c16d",
   "file": "posts/2026-10-14-will-the-real-slim-shady-please-stand.md",
   "revisions": [
-   "22a8c7df96062b83"
+   "22a8c7df96062b83",
+   "8c70ea639f13c993"
   ]
  },
  "god-took-over-my-code-repo": {

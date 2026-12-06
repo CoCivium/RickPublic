@@ -4,3 +4,5 @@
 {"ts": "2026-12-05T15:08:46", "feed_items": 20, "new": 0, "changed": 0, "unchanged": 20, "total_known": 20}
 {"ts":"2026-12-05T15:08:49.4300983-05:00","pushed":"5cd1033dcda21947234d6f78220b953bcb76d3bb"}
 {"ts": "2026-12-05T16:13:07", "feed_items": 20, "new": 0, "changed": 0, "unchanged": 20, "total_known": 20}
+{"ts":"2026-12-05T16:13:10.6486878-05:00","pushed":"4a8afb1b708c0e62fc0fc8217a38b1e6f5ba6733"}
+{"ts": "2026-12-05T20:41:49", "feed_items": 20, "new": 1, "changed": 1, "unchanged": 18, "total_known": 21}
