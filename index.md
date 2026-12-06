@@ -4,6 +4,7 @@ title: RickPublic (mirror)
 
 Owner-maintained mirror of [rickpublic.substack.com](https://rickpublic.substack.com). Each page links its Substack original as canonical. Machine-readable: [llms.txt](llms.txt) · [posts.json](posts.json).
 
+- 2026-12-06: [Bad Robot (AI) vs Good Robot (IA)](posts/2026-12-06-bad-robot-ai-vs-good-robot-ia.html) ([original](https://rickpublic.substack.com/p/bad-robot-ai-vs-good-robot-ia))
 - 2026-12-05: [What If Your Words Could Help Fix the World?](posts/2026-12-05-what-if-your-words-could-help-fix.html) ([original](https://rickpublic.substack.com/p/what-if-your-words-could-help-fix))
 - 2026-12-03: [Who Needs Humans, Anyways?](posts/2026-12-03-who-needs-humans-anyways.html) ([original](https://rickpublic.substack.com/p/who-needs-humans-anyways))
 - 2026-12-01: [Does Freedom Mean Unemployment, or Opportunity?](posts/2026-12-01-does-freedom-mean-unemployment-or.html) ([original](https://rickpublic.substack.com/p/does-freedom-mean-unemployment-or))
