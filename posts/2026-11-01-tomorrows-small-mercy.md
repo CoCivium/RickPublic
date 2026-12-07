@@ -3,9 +3,9 @@ title: "Tomorrow's Small Mercy"
 date: "2026-11-01"
 canonical_url: "https://rickpublic.substack.com/p/tomorrows-small-mercy"
 source: "substack-rss"
-sha256: "452a2df86d4bab4b96496f538a08cd0b0604d5f589e8dade32186f2edc2047df"
+sha256: "dceb9d611ccbbe93c7e0a202711431eb0a6673d09e057a63e7286e4a03e4c01a"
 author: "RickPublic"
-synced: "2026-12-05T14:11:35"
+synced: "2026-12-07T14:41:48"
 ---
 
 # Tomorrow's Small Mercy
