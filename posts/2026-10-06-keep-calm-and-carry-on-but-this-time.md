@@ -3,9 +3,9 @@ title: "Keep Calm and Carry On (But This Time With Receipts)"
 date: "2026-10-06"
 canonical_url: "https://rickpublic.substack.com/p/keep-calm-and-carry-on-but-this-time"
 source: "substack-rss"
-sha256: "0086e9ed14e54b3e21bdbb35c4d18c3bca2e296bfc66f91fcaef5fdae91092e4"
+sha256: "7588626bf33848074f7eafa0df9f72d6ee4e99fef5c7eb6d073eea287f55bce1"
 author: "RickPublic"
-synced: "2026-12-05T14:11:35"
+synced: "2026-12-07T08:41:48"
 ---
 
 # Keep Calm and Carry On (But This Time With Receipts)

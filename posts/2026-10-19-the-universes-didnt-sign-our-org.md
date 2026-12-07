@@ -3,9 +3,9 @@ title: "THE UNIVERSES DIDN'T SIGN OUR ORG CHART"
 date: "2026-10-19"
 canonical_url: "https://rickpublic.substack.com/p/the-universes-didnt-sign-our-org"
 source: "substack-rss"
-sha256: "3b148c8f3f3c3791178d085ef15db79633cfc835090376a2e0f3204a3f94c125"
+sha256: "982a5f5544bf3b6b608bfd75f043aa3b12e1f8c82040d03b319be75039a438d4"
 author: "RickPublic"
-synced: "2026-12-05T14:11:35"
+synced: "2026-12-07T08:41:48"
 ---
 
 # THE UNIVERSES DIDN'T SIGN OUR ORG CHART

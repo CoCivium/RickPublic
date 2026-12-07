@@ -3,9 +3,9 @@ title: "The AI Wars"
 date: "2026-09-03"
 canonical_url: "https://rickpublic.substack.com/p/the-ai-wars"
 source: "substack-rss"
-sha256: "49cd761763237edf5cdd6742365f255862902e6aeaf23741f4f9b20eafca80ec"
+sha256: "1d4798b1d16e52a0c3f10d41402c2d8b08d3d53dbbc703208a554b83bbbf0cb8"
 author: "RickPublic"
-synced: "2026-12-05T14:11:35"
+synced: "2026-12-07T08:41:48"
 ---
 
 # The AI Wars
