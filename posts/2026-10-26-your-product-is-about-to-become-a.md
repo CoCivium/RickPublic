@@ -3,9 +3,9 @@ title: "Your Product Is About to Become a Parts Bin"
 date: "2026-10-26"
 canonical_url: "https://rickpublic.substack.com/p/your-product-is-about-to-become-a"
 source: "substack-rss"
-sha256: "be04e869fe632d720126141c68af37b50976e180d6b2f9460948e94474809090"
+sha256: "461786bdbe8ae8088c39747dd2e8ef6cd6708784d6ced1aa3973312cf7081e72"
 author: "RickPublic"
-synced: "2026-12-05T14:11:35"
+synced: "2026-12-08T14:41:48"
 ---
 
 # Your Product Is About to Become a Parts Bin

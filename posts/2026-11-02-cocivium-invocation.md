@@ -3,9 +3,9 @@ title: "CoCivium Invocation"
 date: "2026-11-02"
 canonical_url: "https://rickpublic.substack.com/p/cocivium-invocation"
 source: "substack-rss"
-sha256: "1bdc7099a55d1992552cf66764256195682018568fe5a0dc5d1ae48f6e3b7c1f"
+sha256: "d6175f4387e5ea473a572c8c7a2c9a15b5716edd3b093cd77e4f40cae89dface"
 author: "RickPublic"
-synced: "2026-12-05T14:11:35"
+synced: "2026-12-08T14:41:48"
 ---
 
 # CoCivium Invocation
