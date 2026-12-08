@@ -3,9 +3,9 @@ title: "The CoCivium Salute v3"
 date: "2026-10-18"
 canonical_url: "https://rickpublic.substack.com/p/the-cocivium-salute-v3"
 source: "substack-rss"
-sha256: "63832884623ea794ad40f2a471eeac086d3d4d10ff6f3026e4ab1e018da5ba18"
+sha256: "20c1ab570ef5f5e9ea7a90e7e34ef86cf0a95d042417d29e393b295d10152276"
 author: "RickPublic"
-synced: "2026-12-05T14:11:35"
+synced: "2026-12-08T02:41:48"
 ---
 
 # The CoCivium Salute v3

@@ -3,9 +3,9 @@ title: "Dear Giants, Colin Has Questions"
 date: "2026-09-21"
 canonical_url: "https://rickpublic.substack.com/p/dear-giants-colin-has-questions"
 source: "substack-rss"
-sha256: "b2beaeb1817c8bf1492d571399fd2e19d1c4fa7454baf299d1d47ff9afcba3e5"
+sha256: "3de34bf1cb226512fcf6de5f1335facec4071cd027c0be97017d03ec648b9c45"
 author: "RickPublic"
-synced: "2026-12-05T14:11:35"
+synced: "2026-12-08T02:41:48"
 ---
 
 # Dear Giants, Colin Has Questions

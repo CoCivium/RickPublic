@@ -3,9 +3,9 @@ title: "We Are Here — CoCivium Coming Out Party"
 date: "2026-10-07"
 canonical_url: "https://rickpublic.substack.com/p/we-are-here-cocivium-coming-out-party"
 source: "substack-rss"
-sha256: "55c1514324cb980b0136bb988081a95b601bbcc4c7129a2fc7fbbf2b7d5bbf8c"
+sha256: "118341d90edf5755b0fc0b5bd5d7dff0386cb78913d81dd399b2fe4e4e9f58a8"
 author: "RickPublic"
-synced: "2026-12-05T14:11:35"
+synced: "2026-12-08T02:41:48"
 ---
 
 # We Are Here — CoCivium Coming Out Party
