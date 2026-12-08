@@ -3,9 +3,9 @@ title: "Does Freedom Mean Unemployment, or Opportunity?"
 date: "2026-12-01"
 canonical_url: "https://rickpublic.substack.com/p/does-freedom-mean-unemployment-or"
 source: "substack-rss"
-sha256: "6e82cf7dd6193fa470ef979f92ec8659f457aed2b3e9d811482781fedf78e24d"
+sha256: "3204d8d610293a31a6a1557d6143b6e9a483b78ac87fcd594e204fc4c4f5f006"
 author: "RickPublic"
-synced: "2026-12-05T14:11:35"
+synced: "2026-12-08T08:41:48"
 ---
 
 # Does Freedom Mean Unemployment, or Opportunity?

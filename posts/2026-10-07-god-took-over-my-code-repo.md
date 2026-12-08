@@ -3,9 +3,9 @@ title: "GOD TOOK OVER MY CODE REPO"
 date: "2026-10-07"
 canonical_url: "https://rickpublic.substack.com/p/god-took-over-my-code-repo"
 source: "substack-rss"
-sha256: "b2d676c56de8a124bb7929736e6ae24412ed6e5faf4ff8082948c2d10d991b60"
+sha256: "7aab7a9419f55c69952c75472d852e2b9b3395197811df636a665b9ba77d3f02"
 author: "RickPublic"
-synced: "2026-12-05T14:11:35"
+synced: "2026-12-08T08:41:48"
 ---
 
 # GOD TOOK OVER MY CODE REPO
