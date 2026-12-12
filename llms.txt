@@ -26,3 +26,6 @@
 - [The AI Wars](https://rickpublic.substack.com/p/the-ai-wars): 2026-09-03 (mirror: posts/2026-09-03-the-ai-wars.md)
 - [The AI CoSanity Laws](https://rickpublic.substack.com/p/the-ai-cosanity-laws): 2026-08-17 (mirror: posts/2026-08-17-the-ai-cosanity-laws.md)
 - [Meet CoCivia: Rights Before Proof](https://rickpublic.substack.com/p/meet-cocivia-rights-before-proof): 2026-07-24 (mirror: posts/2026-07-24-meet-cocivia-rights-before-proof.md)
+
+## Talks
+- [How to Study the Black Box: Is AI Already Too Alien?](talks/how-to-study-the-black-box.md): free talk offer; studying AI from the outside by measuring human work around it.
