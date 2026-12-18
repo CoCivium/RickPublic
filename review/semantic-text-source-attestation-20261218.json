@@ -1,0 +1,212 @@
+{
+  "schema": "RickPublic.semanticTextAttestation.r0",
+  "state": "TEXT_ONLY_ARCHIVAL_CANDIDATE",
+  "source_r4_head": "4c6660525cfc0b8622d759a8dc2f5f07619368a5",
+  "source_r4_receipt_sha256": "64e3c1a4f3217662a958f053fa7ec58dc7bc21b1d6a7af7eda35c0803f7149bb",
+  "base": "3d10181986119d6afb1b15cda9dd683bf4da250d",
+  "articles": [
+    {
+      "slug": "ai-prompt-what-time-is-it",
+      "post_id": 202628985,
+      "canonical_url": "https://rickpublic.substack.com/p/ai-prompt-what-time-is-it",
+      "byline": [
+        {
+          "name": "RickPublic",
+          "handle": "rickpublic"
+        }
+      ],
+      "source_raw_sha256": "13ed66a77d8c7e5d6ff547ebac57c3cd539169c02d7c840c8d779b0d6fd36e3d",
+      "source_r4_markdown_sha256": "4c460bbf5e14449047efbe9d8865f15e34326de7c78f83b0ec57d31f19c44820",
+      "original_normalized_text_sha256": "818c3090ca4e95dd73cdb60868b6d4075f98379329fbf273ea8d1d8da8ed6011",
+      "file": "posts/2026-06-18-ai-prompt-what-time-is-it.md",
+      "text_derivative_sha256": "554d6f1385640231423947cd00c5ba74ffa9854f30f3ecebd88aea7a94390016",
+      "raw_custody": "private-not-public",
+      "asset_count_at_source": 4
+    },
+    {
+      "slug": "civium",
+      "post_id": 163200277,
+      "canonical_url": "https://rickpublic.substack.com/p/civium",
+      "byline": [
+        {
+          "name": "RickPublic",
+          "handle": "rickpublic"
+        }
+      ],
+      "source_raw_sha256": "8824a9875de92eb5237bf07039cc6bf3cbf532d7c8e6837563581d3f644c5a7f",
+      "source_r4_markdown_sha256": "eb9040f1f83d18cd5cc2a29b545682ac4c64bd6741f46d620f6fa1caad4fb747",
+      "original_normalized_text_sha256": "e7e3c7de35a09e23de7d957b59cce0850f87346faac2c3a3bddc17ec08233f22",
+      "file": "posts/2025-05-09-civium.md",
+      "text_derivative_sha256": "cb6f440a17bf37da0edd9fcc74b1d5fc7feaea47faba2fd6dab21e731d063f1c",
+      "raw_custody": "private-not-public",
+      "asset_count_at_source": 4
+    },
+    {
+      "slug": "coreharmonic-directives",
+      "post_id": 161815720,
+      "canonical_url": "https://rickpublic.substack.com/p/coreharmonic-directives",
+      "byline": [
+        {
+          "name": "RickPublic",
+          "handle": "rickpublic"
+        }
+      ],
+      "source_raw_sha256": "0dbd5f77505e9a8b5be2d7950be39c2d8c4121e7571bae86c78cce81af62d342",
+      "source_r4_markdown_sha256": "c63667558d1a7f909f70c0425cd2bd0de6ee41f2ca27939f77204a90c35885ff",
+      "original_normalized_text_sha256": "1ad6ef76cd4f325551790aa57b751dd3a3eb3cfe2b3039a397cc322458248c18",
+      "file": "posts/2025-04-22-coreharmonic-directives.md",
+      "text_derivative_sha256": "2fe7e71e8cda34eba11eddbc026471108e859810617951cc89e88d12e3e98ba5",
+      "raw_custody": "private-not-public",
+      "asset_count_at_source": 2
+    },
+    {
+      "slug": "how-to-make-ai-go-insane",
+      "post_id": 203128328,
+      "canonical_url": "https://rickpublic.substack.com/p/how-to-make-ai-go-insane",
+      "byline": [
+        {
+          "name": "RickPublic",
+          "handle": "rickpublic"
+        }
+      ],
+      "source_raw_sha256": "5774107159ee67f819c495f526390db5c3556eab3c15eeae7539be616fda0c12",
+      "source_r4_markdown_sha256": "1a4e8021494ff1a017cdb0ffc1f2bfb7abaca12134e26bfd0204b822d1c8de5a",
+      "original_normalized_text_sha256": "018a99d6345813bf1718f192c5c376b1438c841ce5889abd808751e3c2449985",
+      "file": "posts/2026-06-22-how-to-make-ai-go-insane.md",
+      "text_derivative_sha256": "6c24bd99338fa39bc47f4d8de2b4624556257ecfa01a10abbb04496feab6ab0c",
+      "raw_custody": "private-not-public",
+      "asset_count_at_source": 4
+    },
+    {
+      "slug": "is-democracy-obsolete",
+      "post_id": 161895731,
+      "canonical_url": "https://rickpublic.substack.com/p/is-democracy-obsolete",
+      "byline": [
+        {
+          "name": "RickPublic",
+          "handle": "rickpublic"
+        }
+      ],
+      "source_raw_sha256": "9c0aeebf79fed5843560fea3fc19ed7a912fb9d975e9a04d9226660235a4613c",
+      "source_r4_markdown_sha256": "f9b2c8c8745114d48482012ad8392df6bf78b087bda0396b7025155cac9afdba",
+      "original_normalized_text_sha256": "0d094aef7e3e5ff218cf311cfc333449579adb2fb3ffb3be6b121e5c1dc65898",
+      "file": "posts/2025-04-22-is-democracy-obsolete.md",
+      "text_derivative_sha256": "8b70d27abf55e94d022d2de8b5c17468f0645863da06ac70bd3d4c0155c7134c",
+      "raw_custody": "private-not-public",
+      "asset_count_at_source": 2
+    },
+    {
+      "slug": "redistribute-your-rolodex",
+      "post_id": 206803308,
+      "canonical_url": "https://rickpublic.substack.com/p/redistribute-your-rolodex",
+      "byline": [
+        {
+          "name": "RickPublic",
+          "handle": "rickpublic"
+        }
+      ],
+      "source_raw_sha256": "93af7f4ca5e2752aa86023f413c305db814a486a27ea62f78b1f82574b6a388e",
+      "source_r4_markdown_sha256": "28680ecce77b1cd20ad2eb7808cc7856a2b06c5ea7c28b07c3e823bff97091b8",
+      "original_normalized_text_sha256": "6452b20e8b687391de2cf9775ac18f04837cb0200dc60a61f727b85bbb000f85",
+      "file": "posts/2026-07-13-redistribute-your-rolodex.md",
+      "text_derivative_sha256": "f07719071cca97d565e6bb815f327686b233b0023f3d96e97c953ba396d8bb74",
+      "raw_custody": "private-not-public",
+      "asset_count_at_source": 2
+    },
+    {
+      "slug": "start-here",
+      "post_id": 167683266,
+      "canonical_url": "https://rickpublic.substack.com/p/start-here",
+      "byline": [
+        {
+          "name": "RickPublic",
+          "handle": "rickpublic"
+        }
+      ],
+      "source_raw_sha256": "7aab76e79b722fdfa9a042496cb8b09ca3b1683cede61f97120aee2bff0b3031",
+      "source_r4_markdown_sha256": "77a0a62cdadbe9f83ab640a1be9eb3384fb9c19f8646656d9e7e24326b5ea744",
+      "original_normalized_text_sha256": "dcaebc2bede0b2926a86aa7b3c7863b1e3f4f8436821fb37d7601d849cad082a",
+      "file": "posts/2025-07-06-start-here.md",
+      "text_derivative_sha256": "d00e7c36f65cdf409886954cdceb11d9640cba2a70ae25a9702ed1da827978bf",
+      "raw_custody": "private-not-public",
+      "asset_count_at_source": 4
+    },
+    {
+      "slug": "the-view-from-future-you",
+      "post_id": 186807285,
+      "canonical_url": "https://rickpublic.substack.com/p/the-view-from-future-you",
+      "byline": [
+        {
+          "name": "RickPublic",
+          "handle": "rickpublic"
+        }
+      ],
+      "source_raw_sha256": "4a94379b4ab072aa08f6bdd37f41fcf044a0c5fe49a110e14369e4cb963c9f3e",
+      "source_r4_markdown_sha256": "cc39f06aed155b81a30b26732ca95ff4423577f2e3023d66f664263e1d28ab48",
+      "original_normalized_text_sha256": "7668f26276245a25852c7c88d124b488600403c629c0215ad16b4bf3c711635f",
+      "file": "posts/2026-02-06-the-view-from-future-you.md",
+      "text_derivative_sha256": "5b5234d99b3c8a64c30d70c0153c976e61bb3c84095c0ae743357d0b8f60f438",
+      "raw_custody": "private-not-public",
+      "asset_count_at_source": 4
+    },
+    {
+      "slug": "union-platform",
+      "post_id": 161968905,
+      "canonical_url": "https://rickpublic.substack.com/p/union-platform",
+      "byline": [
+        {
+          "name": "RickPublic",
+          "handle": "rickpublic"
+        }
+      ],
+      "source_raw_sha256": "a7d964bc8d9891d055e1d62dd0df73fa1971567d6b882be3c8fd3e235a157160",
+      "source_r4_markdown_sha256": "dc0b744214d5c2a5137d287d60ef60ebde836a13523c0844e47c00c1f2ecf627",
+      "original_normalized_text_sha256": "4a8d95a5b44313c271ae15958aceab13f3a1d59451f05bac6b80a9fb2af5c40d",
+      "file": "posts/2025-04-23-union-platform.md",
+      "text_derivative_sha256": "b16b869f7da7f41a11c606cd0f43866a89470004494ffbe9d2cf2d0c1c4630d3",
+      "raw_custody": "private-not-public",
+      "asset_count_at_source": 4
+    },
+    {
+      "slug": "unnatural-evolution",
+      "post_id": 161814327,
+      "canonical_url": "https://rickpublic.substack.com/p/unnatural-evolution",
+      "byline": [
+        {
+          "name": "RickPublic",
+          "handle": "rickpublic"
+        }
+      ],
+      "source_raw_sha256": "b4b15fe413efc15528ac26daec8e681789f59a192d7218ef20909f3fba4270c4",
+      "source_r4_markdown_sha256": "e345a775e0ea37b5606887130d02921e47e33cf7fcf39ff40c6a358bddc97417",
+      "original_normalized_text_sha256": "ed5ee13b43612e7f82a7a21a3dbc67bbc6beb24d2d3c05ff795d3b99eebbe3c7",
+      "file": "posts/2025-04-22-unnatural-evolution.md",
+      "text_derivative_sha256": "553d9374f61d5027822865d03b1617671621428a95ed13d81010dd121e8f4d98",
+      "raw_custody": "private-not-public",
+      "asset_count_at_source": 2
+    },
+    {
+      "slug": "when-minds-cant-meet",
+      "post_id": 169497054,
+      "canonical_url": "https://rickpublic.substack.com/p/when-minds-cant-meet",
+      "byline": [
+        {
+          "name": "RickPublic",
+          "handle": "rickpublic"
+        }
+      ],
+      "source_raw_sha256": "1eac137eaf720b04f3d955298334b5ca71d2ee6405fb8041bd6b2db7731b8c0a",
+      "source_r4_markdown_sha256": "9e57f5033a82f256897146f70cfe6367a912810c2da1715115fda6062839d0d3",
+      "original_normalized_text_sha256": "2c0f73eb1151363efda57ad20fad5439a948180c2c685c059de4fe034940b219",
+      "file": "posts/2025-08-15-when-minds-cant-meet.md",
+      "text_derivative_sha256": "615160a7fc6735cdc98e3c922f4387178e56a07c7b89124480c822a8eefd6744",
+      "raw_custody": "private-not-public",
+      "asset_count_at_source": 4
+    }
+  ],
+  "nonclaims": [
+    "Raw HTML and media not included.",
+    "Source attribution is a public publication witness, not a legal determination of exclusive ownership.",
+    "Historical article claims not fact-checked or editorially endorsed."
+  ]
+}

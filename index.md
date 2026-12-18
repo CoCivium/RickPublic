@@ -2,7 +2,7 @@
 title: RickPublic (mirror)
 ---
 
-Owner-maintained mirror of [rickpublic.substack.com](https://rickpublic.substack.com). Each page links its Substack original as canonical. Machine-readable: [llms.txt](llms.txt) · [posts.json](posts.json).
+Owner-maintained mirror of [rickpublic.substack.com](https://rickpublic.substack.com). Each page links its Substack original as canonical. Machine-readable: [llms.txt](llms.txt) and [posts.json](posts.json).
 
 - 2026-12-06: [Bad Robot (AI) vs Good Robot (IA)](posts/2026-12-06-bad-robot-ai-vs-good-robot-ia.html) ([original](https://rickpublic.substack.com/p/bad-robot-ai-vs-good-robot-ia))
 - 2026-12-05: [What If Your Words Could Help Fix the World?](posts/2026-12-05-what-if-your-words-could-help-fix.html) ([original](https://rickpublic.substack.com/p/what-if-your-words-could-help-fix))
@@ -18,11 +18,22 @@ Owner-maintained mirror of [rickpublic.substack.com](https://rickpublic.substack
 - 2026-10-18: [The CoCivium Salute v3](posts/2026-10-18-the-cocivium-salute-v3.html) ([original](https://rickpublic.substack.com/p/the-cocivium-salute-v3))
 - 2026-10-15: [We Turned $80 of Junk Into $7,600 of Super Devices — In Our House — Instantly and for Free](posts/2026-10-15-we-turned-80-of-junk-into-7600-of.html) ([original](https://rickpublic.substack.com/p/we-turned-80-of-junk-into-7600-of))
 - 2026-10-14: [Will the real Slim Shady Please Stand Up?](posts/2026-10-14-will-the-real-slim-shady-please-stand.html) ([original](https://rickpublic.substack.com/p/will-the-real-slim-shady-please-stand))
-- 2026-10-07: [GOD TOOK OVER MY CODE REPO](posts/2026-10-07-god-took-over-my-code-repo.html) ([original](https://rickpublic.substack.com/p/god-took-over-my-code-repo))
 - 2026-10-07: [We Are Here — CoCivium Coming Out Party](posts/2026-10-07-we-are-here-cocivium-coming-out-party.html) ([original](https://rickpublic.substack.com/p/we-are-here-cocivium-coming-out-party))
+- 2026-10-07: [GOD TOOK OVER MY CODE REPO](posts/2026-10-07-god-took-over-my-code-repo.html) ([original](https://rickpublic.substack.com/p/god-took-over-my-code-repo))
 - 2026-10-06: [Keep Calm and Carry On (But This Time With Receipts)](posts/2026-10-06-keep-calm-and-carry-on-but-this-time.html) ([original](https://rickpublic.substack.com/p/keep-calm-and-carry-on-but-this-time))
 - 2026-10-06: [I fired my AI providers tonight. Here is the receipt.](posts/2026-10-06-i-fired-my-ai-providers-tonight-here.html) ([original](https://rickpublic.substack.com/p/i-fired-my-ai-providers-tonight-here))
 - 2026-09-21: [Dear Giants, Colin Has Questions](posts/2026-09-21-dear-giants-colin-has-questions.html) ([original](https://rickpublic.substack.com/p/dear-giants-colin-has-questions))
 - 2026-09-03: [The AI Wars](posts/2026-09-03-the-ai-wars.html) ([original](https://rickpublic.substack.com/p/the-ai-wars))
 - 2026-08-17: [The AI CoSanity Laws](posts/2026-08-17-the-ai-cosanity-laws.html) ([original](https://rickpublic.substack.com/p/the-ai-cosanity-laws))
 - 2026-07-24: [Meet CoCivia: Rights Before Proof](posts/2026-07-24-meet-cocivia-rights-before-proof.html) ([original](https://rickpublic.substack.com/p/meet-cocivia-rights-before-proof))
+- 2026-07-13: [Redistribute Your Rolodex](posts/2026-07-13-redistribute-your-rolodex.html) ([original](https://rickpublic.substack.com/p/redistribute-your-rolodex))
+- 2026-06-22: [How to Make AI Go Insane](posts/2026-06-22-how-to-make-ai-go-insane.html) ([original](https://rickpublic.substack.com/p/how-to-make-ai-go-insane))
+- 2026-06-18: [AI Prompt: What Time Is It?](posts/2026-06-18-ai-prompt-what-time-is-it.html) ([original](https://rickpublic.substack.com/p/ai-prompt-what-time-is-it))
+- 2026-02-06: [The View From Future You](posts/2026-02-06-the-view-from-future-you.html) ([original](https://rickpublic.substack.com/p/the-view-from-future-you))
+- 2025-08-15: [When Minds Can't Meet](posts/2025-08-15-when-minds-cant-meet.html) ([original](https://rickpublic.substack.com/p/when-minds-cant-meet))
+- 2025-07-06: [Start Here](posts/2025-07-06-start-here.html) ([original](https://rickpublic.substack.com/p/start-here))
+- 2025-05-09: ["CoCivium" ](posts/2025-05-09-civium.html) ([original](https://rickpublic.substack.com/p/civium))
+- 2025-04-23: [Union Platform](posts/2025-04-23-union-platform.html) ([original](https://rickpublic.substack.com/p/union-platform))
+- 2025-04-22: [Unnatural Evolution](posts/2025-04-22-unnatural-evolution.html) ([original](https://rickpublic.substack.com/p/unnatural-evolution))
+- 2025-04-22: [🔄 Is Democracy Obsolete?](posts/2025-04-22-is-democracy-obsolete.html) ([original](https://rickpublic.substack.com/p/is-democracy-obsolete))
+- 2025-04-22: [Coreharmonic Directives](posts/2025-04-22-coreharmonic-directives.html) ([original](https://rickpublic.substack.com/p/coreharmonic-directives))
