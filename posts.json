@@ -112,20 +112,20 @@
     "sha256": "8c70ea639f13c9937bd86668f8886636c88578ff61dfa0a1b73ca0e0e6c9c16d"
   },
   {
-    "slug": "god-took-over-my-code-repo",
-    "title": "GOD TOOK OVER MY CODE REPO",
-    "date": "2026-10-07",
-    "canonical_url": "https://rickpublic.substack.com/p/god-took-over-my-code-repo",
-    "markdown": "posts/2026-10-07-god-took-over-my-code-repo.md",
-    "sha256": "7aab7a9419f55c69952c75472d852e2b9b3395197811df636a665b9ba77d3f02"
-  },
-  {
     "slug": "we-are-here-cocivium-coming-out-party",
     "title": "We Are Here — CoCivium Coming Out Party",
     "date": "2026-10-07",
     "canonical_url": "https://rickpublic.substack.com/p/we-are-here-cocivium-coming-out-party",
     "markdown": "posts/2026-10-07-we-are-here-cocivium-coming-out-party.md",
     "sha256": "118341d90edf5755b0fc0b5bd5d7dff0386cb78913d81dd399b2fe4e4e9f58a8"
+  },
+  {
+    "slug": "god-took-over-my-code-repo",
+    "title": "GOD TOOK OVER MY CODE REPO",
+    "date": "2026-10-07",
+    "canonical_url": "https://rickpublic.substack.com/p/god-took-over-my-code-repo",
+    "markdown": "posts/2026-10-07-god-took-over-my-code-repo.md",
+    "sha256": "7aab7a9419f55c69952c75472d852e2b9b3395197811df636a665b9ba77d3f02"
   },
   {
     "slug": "keep-calm-and-carry-on-but-this-time",
@@ -174,5 +174,115 @@
     "canonical_url": "https://rickpublic.substack.com/p/meet-cocivia-rights-before-proof",
     "markdown": "posts/2026-07-24-meet-cocivia-rights-before-proof.md",
     "sha256": "050595ff192c3a1df92ead91a804fdaaa09703b3daa79857b96c8b77e722be91"
+  },
+  {
+    "slug": "redistribute-your-rolodex",
+    "title": "Redistribute Your Rolodex",
+    "date": "2026-07-13",
+    "canonical_url": "https://rickpublic.substack.com/p/redistribute-your-rolodex",
+    "markdown": "posts/2026-07-13-redistribute-your-rolodex.md",
+    "sha256": "93af7f4ca5e2752aa86023f413c305db814a486a27ea62f78b1f82574b6a388e",
+    "raw_custody": "private-not-public",
+    "text_derivative_sha256": "f07719071cca97d565e6bb815f327686b233b0023f3d96e97c953ba396d8bb74"
+  },
+  {
+    "slug": "how-to-make-ai-go-insane",
+    "title": "How to Make AI Go Insane",
+    "date": "2026-06-22",
+    "canonical_url": "https://rickpublic.substack.com/p/how-to-make-ai-go-insane",
+    "markdown": "posts/2026-06-22-how-to-make-ai-go-insane.md",
+    "sha256": "5774107159ee67f819c495f526390db5c3556eab3c15eeae7539be616fda0c12",
+    "raw_custody": "private-not-public",
+    "text_derivative_sha256": "6c24bd99338fa39bc47f4d8de2b4624556257ecfa01a10abbb04496feab6ab0c"
+  },
+  {
+    "slug": "ai-prompt-what-time-is-it",
+    "title": "AI Prompt: What Time Is It?",
+    "date": "2026-06-18",
+    "canonical_url": "https://rickpublic.substack.com/p/ai-prompt-what-time-is-it",
+    "markdown": "posts/2026-06-18-ai-prompt-what-time-is-it.md",
+    "sha256": "13ed66a77d8c7e5d6ff547ebac57c3cd539169c02d7c840c8d779b0d6fd36e3d",
+    "raw_custody": "private-not-public",
+    "text_derivative_sha256": "554d6f1385640231423947cd00c5ba74ffa9854f30f3ecebd88aea7a94390016"
+  },
+  {
+    "slug": "the-view-from-future-you",
+    "title": "The View From Future You",
+    "date": "2026-02-06",
+    "canonical_url": "https://rickpublic.substack.com/p/the-view-from-future-you",
+    "markdown": "posts/2026-02-06-the-view-from-future-you.md",
+    "sha256": "4a94379b4ab072aa08f6bdd37f41fcf044a0c5fe49a110e14369e4cb963c9f3e",
+    "raw_custody": "private-not-public",
+    "text_derivative_sha256": "5b5234d99b3c8a64c30d70c0153c976e61bb3c84095c0ae743357d0b8f60f438"
+  },
+  {
+    "slug": "when-minds-cant-meet",
+    "title": "When Minds Can't Meet",
+    "date": "2025-08-15",
+    "canonical_url": "https://rickpublic.substack.com/p/when-minds-cant-meet",
+    "markdown": "posts/2025-08-15-when-minds-cant-meet.md",
+    "sha256": "1eac137eaf720b04f3d955298334b5ca71d2ee6405fb8041bd6b2db7731b8c0a",
+    "raw_custody": "private-not-public",
+    "text_derivative_sha256": "615160a7fc6735cdc98e3c922f4387178e56a07c7b89124480c822a8eefd6744"
+  },
+  {
+    "slug": "start-here",
+    "title": "Start Here",
+    "date": "2025-07-06",
+    "canonical_url": "https://rickpublic.substack.com/p/start-here",
+    "markdown": "posts/2025-07-06-start-here.md",
+    "sha256": "7aab76e79b722fdfa9a042496cb8b09ca3b1683cede61f97120aee2bff0b3031",
+    "raw_custody": "private-not-public",
+    "text_derivative_sha256": "d00e7c36f65cdf409886954cdceb11d9640cba2a70ae25a9702ed1da827978bf"
+  },
+  {
+    "slug": "civium",
+    "title": "\"CoCivium\" ",
+    "date": "2025-05-09",
+    "canonical_url": "https://rickpublic.substack.com/p/civium",
+    "markdown": "posts/2025-05-09-civium.md",
+    "sha256": "8824a9875de92eb5237bf07039cc6bf3cbf532d7c8e6837563581d3f644c5a7f",
+    "raw_custody": "private-not-public",
+    "text_derivative_sha256": "cb6f440a17bf37da0edd9fcc74b1d5fc7feaea47faba2fd6dab21e731d063f1c"
+  },
+  {
+    "slug": "union-platform",
+    "title": "Union Platform",
+    "date": "2025-04-23",
+    "canonical_url": "https://rickpublic.substack.com/p/union-platform",
+    "markdown": "posts/2025-04-23-union-platform.md",
+    "sha256": "a7d964bc8d9891d055e1d62dd0df73fa1971567d6b882be3c8fd3e235a157160",
+    "raw_custody": "private-not-public",
+    "text_derivative_sha256": "b16b869f7da7f41a11c606cd0f43866a89470004494ffbe9d2cf2d0c1c4630d3"
+  },
+  {
+    "slug": "unnatural-evolution",
+    "title": "Unnatural Evolution",
+    "date": "2025-04-22",
+    "canonical_url": "https://rickpublic.substack.com/p/unnatural-evolution",
+    "markdown": "posts/2025-04-22-unnatural-evolution.md",
+    "sha256": "b4b15fe413efc15528ac26daec8e681789f59a192d7218ef20909f3fba4270c4",
+    "raw_custody": "private-not-public",
+    "text_derivative_sha256": "553d9374f61d5027822865d03b1617671621428a95ed13d81010dd121e8f4d98"
+  },
+  {
+    "slug": "is-democracy-obsolete",
+    "title": "🔄 Is Democracy Obsolete?",
+    "date": "2025-04-22",
+    "canonical_url": "https://rickpublic.substack.com/p/is-democracy-obsolete",
+    "markdown": "posts/2025-04-22-is-democracy-obsolete.md",
+    "sha256": "9c0aeebf79fed5843560fea3fc19ed7a912fb9d975e9a04d9226660235a4613c",
+    "raw_custody": "private-not-public",
+    "text_derivative_sha256": "8b70d27abf55e94d022d2de8b5c17468f0645863da06ac70bd3d4c0155c7134c"
+  },
+  {
+    "slug": "coreharmonic-directives",
+    "title": "Coreharmonic Directives",
+    "date": "2025-04-22",
+    "canonical_url": "https://rickpublic.substack.com/p/coreharmonic-directives",
+    "markdown": "posts/2025-04-22-coreharmonic-directives.md",
+    "sha256": "0dbd5f77505e9a8b5be2d7950be39c2d8c4121e7571bae86c78cce81af62d342",
+    "raw_custody": "private-not-public",
+    "text_derivative_sha256": "2fe7e71e8cda34eba11eddbc026471108e859810617951cc89e88d12e3e98ba5"
   }
 ]

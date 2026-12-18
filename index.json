@@ -1,234 +1,355 @@
 {
- "bad-robot-ai-vs-good-robot-ia": {
-  "title": "Bad Robot (AI) vs Good Robot (IA)",
-  "date": "2026-12-06",
-  "url": "https://rickpublic.substack.com/p/bad-robot-ai-vs-good-robot-ia",
-  "sha256": "d200d0c83bd989a59fb261c9efad0e8c7e4aa1a7805cc77b3eeddc5aaaf013b8",
-  "file": "posts/2026-12-06-bad-robot-ai-vs-good-robot-ia.md",
-  "revisions": [
-   "d200d0c83bd989a5"
-  ]
- },
- "what-if-your-words-could-help-fix": {
-  "title": "What If Your Words Could Help Fix the World?",
-  "date": "2026-12-05",
-  "url": "https://rickpublic.substack.com/p/what-if-your-words-could-help-fix",
-  "sha256": "61e52e17c89b5f158b3eb9f1f31a30b1b885035bb2f7b0d4fe7bea390da16531",
-  "file": "posts/2026-12-05-what-if-your-words-could-help-fix.md",
-  "revisions": [
-   "61e52e17c89b5f15"
-  ]
- },
- "who-needs-humans-anyways": {
-  "title": "Who Needs Humans, Anyways?",
-  "date": "2026-12-03",
-  "url": "https://rickpublic.substack.com/p/who-needs-humans-anyways",
-  "sha256": "073b9eef218248630fd0892b95655a60294a0141a80939a4626d4df605fdf756",
-  "file": "posts/2026-12-03-who-needs-humans-anyways.md",
-  "revisions": [
-   "073b9eef21824863"
-  ]
- },
- "does-freedom-mean-unemployment-or": {
-  "title": "Does Freedom Mean Unemployment, or Opportunity?",
-  "date": "2026-12-01",
-  "url": "https://rickpublic.substack.com/p/does-freedom-mean-unemployment-or",
-  "sha256": "3204d8d610293a31a6a1557d6143b6e9a483b78ac87fcd594e204fc4c4f5f006",
-  "file": "posts/2026-12-01-does-freedom-mean-unemployment-or.md",
-  "revisions": [
-   "6e82cf7dd6193fa4",
-   "3204d8d610293a31"
-  ]
- },
- "should-children-outgrow-us": {
-  "title": "Should Children Outgrow Us?",
-  "date": "2026-11-10",
-  "url": "https://rickpublic.substack.com/p/should-children-outgrow-us",
-  "sha256": "39011b1fb519afe5379414fdcfa84799f04406494c8108bef974c555a4facb57",
-  "file": "posts/2026-11-10-should-children-outgrow-us.md",
-  "revisions": [
-   "39011b1fb519afe5"
-  ]
- },
- "costeward-the-least": {
-  "title": "CoSteward the Least",
-  "date": "2026-11-02",
-  "url": "https://rickpublic.substack.com/p/costeward-the-least",
-  "sha256": "51890c56e3e0ced16e9f0ffcc04a51223fed2233ff4980be4f88fa2e5ce4ed3d",
-  "file": "posts/2026-11-02-costeward-the-least.md",
-  "revisions": [
-   "51890c56e3e0ced1"
-  ]
- },
- "cocivium-invocation": {
-  "title": "CoCivium Invocation",
-  "date": "2026-11-02",
-  "url": "https://rickpublic.substack.com/p/cocivium-invocation",
-  "sha256": "d6175f4387e5ea473a572c8c7a2c9a15b5716edd3b093cd77e4f40cae89dface",
-  "file": "posts/2026-11-02-cocivium-invocation.md",
-  "revisions": [
-   "1bdc7099a55d1992",
-   "d6175f4387e5ea47"
-  ]
- },
- "tomorrows-small-mercy": {
-  "title": "Tomorrow's Small Mercy",
-  "date": "2026-11-01",
-  "url": "https://rickpublic.substack.com/p/tomorrows-small-mercy",
-  "sha256": "dceb9d611ccbbe93c7e0a202711431eb0a6673d09e057a63e7286e4a03e4c01a",
-  "file": "posts/2026-11-01-tomorrows-small-mercy.md",
-  "revisions": [
-   "452a2df86d4bab4b",
-   "dceb9d611ccbbe93"
-  ]
- },
- "the-games-have-yet-to-be-invented": {
-  "title": "The Games Have Yet to Be Invented",
-  "date": "2026-10-29",
-  "url": "https://rickpublic.substack.com/p/the-games-have-yet-to-be-invented",
-  "sha256": "0f77672082396615e9a8f83b09dd835978b78811cebfb8816205aeadfd15c1c9",
-  "file": "posts/2026-10-29-the-games-have-yet-to-be-invented.md",
-  "revisions": [
-   "0f77672082396615"
-  ]
- },
- "your-product-is-about-to-become-a": {
-  "title": "Your Product Is About to Become a Parts Bin",
-  "date": "2026-10-26",
-  "url": "https://rickpublic.substack.com/p/your-product-is-about-to-become-a",
-  "sha256": "461786bdbe8ae8088c39747dd2e8ef6cd6708784d6ced1aa3973312cf7081e72",
-  "file": "posts/2026-10-26-your-product-is-about-to-become-a.md",
-  "revisions": [
-   "be04e869fe632d72",
-   "461786bdbe8ae808"
-  ]
- },
- "the-universes-didnt-sign-our-org": {
-  "title": "THE UNIVERSES DIDN'T SIGN OUR ORG CHART",
-  "date": "2026-10-19",
-  "url": "https://rickpublic.substack.com/p/the-universes-didnt-sign-our-org",
-  "sha256": "982a5f5544bf3b6b608bfd75f043aa3b12e1f8c82040d03b319be75039a438d4",
-  "file": "posts/2026-10-19-the-universes-didnt-sign-our-org.md",
-  "revisions": [
-   "3b148c8f3f3c3791",
-   "982a5f5544bf3b6b"
-  ]
- },
- "the-cocivium-salute-v3": {
-  "title": "The CoCivium Salute v3",
-  "date": "2026-10-18",
-  "url": "https://rickpublic.substack.com/p/the-cocivium-salute-v3",
-  "sha256": "20c1ab570ef5f5e9ea7a90e7e34ef86cf0a95d042417d29e393b295d10152276",
-  "file": "posts/2026-10-18-the-cocivium-salute-v3.md",
-  "revisions": [
-   "63832884623ea794",
-   "20c1ab570ef5f5e9"
-  ]
- },
- "we-turned-80-of-junk-into-7600-of": {
-  "title": "We Turned $80 of Junk Into $7,600 of Super Devices — In Our House — Instantly and for Free",
-  "date": "2026-10-15",
-  "url": "https://rickpublic.substack.com/p/we-turned-80-of-junk-into-7600-of",
-  "sha256": "fd36f5a2e7f72eb4b04656067abe6be467dc5664ebf0203dfb662ae102d307ec",
-  "file": "posts/2026-10-15-we-turned-80-of-junk-into-7600-of.md",
-  "revisions": [
-   "fd36f5a2e7f72eb4"
-  ]
- },
- "will-the-real-slim-shady-please-stand": {
-  "title": "Will the real Slim Shady Please Stand Up?",
-  "date": "2026-10-14",
-  "url": "https://rickpublic.substack.com/p/will-the-real-slim-shady-please-stand",
-  "sha256": "8c70ea639f13c9937bd86668f8886636c88578ff61dfa0a1b73ca0e0e6c9c16d",
-  "file": "posts/2026-10-14-will-the-real-slim-shady-please-stand.md",
-  "revisions": [
-   "22a8c7df96062b83",
-   "8c70ea639f13c993"
-  ]
- },
- "god-took-over-my-code-repo": {
-  "title": "GOD TOOK OVER MY CODE REPO",
-  "date": "2026-10-07",
-  "url": "https://rickpublic.substack.com/p/god-took-over-my-code-repo",
-  "sha256": "7aab7a9419f55c69952c75472d852e2b9b3395197811df636a665b9ba77d3f02",
-  "file": "posts/2026-10-07-god-took-over-my-code-repo.md",
-  "revisions": [
-   "b2d676c56de8a124",
-   "7aab7a9419f55c69"
-  ]
- },
- "we-are-here-cocivium-coming-out-party": {
-  "title": "We Are Here — CoCivium Coming Out Party",
-  "date": "2026-10-07",
-  "url": "https://rickpublic.substack.com/p/we-are-here-cocivium-coming-out-party",
-  "sha256": "118341d90edf5755b0fc0b5bd5d7dff0386cb78913d81dd399b2fe4e4e9f58a8",
-  "file": "posts/2026-10-07-we-are-here-cocivium-coming-out-party.md",
-  "revisions": [
-   "55c1514324cb980b",
-   "118341d90edf5755"
-  ]
- },
- "keep-calm-and-carry-on-but-this-time": {
-  "title": "Keep Calm and Carry On (But This Time With Receipts)",
-  "date": "2026-10-06",
-  "url": "https://rickpublic.substack.com/p/keep-calm-and-carry-on-but-this-time",
-  "sha256": "7588626bf33848074f7eafa0df9f72d6ee4e99fef5c7eb6d073eea287f55bce1",
-  "file": "posts/2026-10-06-keep-calm-and-carry-on-but-this-time.md",
-  "revisions": [
-   "0086e9ed14e54b3e",
-   "7588626bf3384807"
-  ]
- },
- "i-fired-my-ai-providers-tonight-here": {
-  "title": "I fired my AI providers tonight. Here is the receipt.",
-  "date": "2026-10-06",
-  "url": "https://rickpublic.substack.com/p/i-fired-my-ai-providers-tonight-here",
-  "sha256": "de2b1f0052addea5cc6d278e34f119024847c700bc1aa937953a6e8556116a1e",
-  "file": "posts/2026-10-06-i-fired-my-ai-providers-tonight-here.md",
-  "revisions": [
-   "de2b1f0052addea5"
-  ]
- },
- "dear-giants-colin-has-questions": {
-  "title": "Dear Giants, Colin Has Questions",
-  "date": "2026-09-21",
-  "url": "https://rickpublic.substack.com/p/dear-giants-colin-has-questions",
-  "sha256": "3de34bf1cb226512fcf6de5f1335facec4071cd027c0be97017d03ec648b9c45",
-  "file": "posts/2026-09-21-dear-giants-colin-has-questions.md",
-  "revisions": [
-   "b2beaeb1817c8bf1",
-   "3de34bf1cb226512"
-  ]
- },
- "the-ai-wars": {
-  "title": "The AI Wars",
-  "date": "2026-09-03",
-  "url": "https://rickpublic.substack.com/p/the-ai-wars",
-  "sha256": "1d4798b1d16e52a0c3f10d41402c2d8b08d3d53dbbc703208a554b83bbbf0cb8",
-  "file": "posts/2026-09-03-the-ai-wars.md",
-  "revisions": [
-   "49cd761763237edf",
-   "1d4798b1d16e52a0"
-  ]
- },
- "the-ai-cosanity-laws": {
-  "title": "The AI CoSanity Laws",
-  "date": "2026-08-17",
-  "url": "https://rickpublic.substack.com/p/the-ai-cosanity-laws",
-  "sha256": "c72e9c7eacdc0806b13170f7cd8b208c10939ff1815be9e0084baa11f2c27043",
-  "file": "posts/2026-08-17-the-ai-cosanity-laws.md",
-  "revisions": [
-   "c72e9c7eacdc0806"
-  ]
- },
- "meet-cocivia-rights-before-proof": {
-  "title": "Meet CoCivia: Rights Before Proof",
-  "date": "2026-07-24",
-  "url": "https://rickpublic.substack.com/p/meet-cocivia-rights-before-proof",
-  "sha256": "050595ff192c3a1df92ead91a804fdaaa09703b3daa79857b96c8b77e722be91",
-  "file": "posts/2026-07-24-meet-cocivia-rights-before-proof.md",
-  "revisions": [
-   "050595ff192c3a1d"
-  ]
- }
+  "bad-robot-ai-vs-good-robot-ia": {
+    "title": "Bad Robot (AI) vs Good Robot (IA)",
+    "date": "2026-12-06",
+    "url": "https://rickpublic.substack.com/p/bad-robot-ai-vs-good-robot-ia",
+    "sha256": "d200d0c83bd989a59fb261c9efad0e8c7e4aa1a7805cc77b3eeddc5aaaf013b8",
+    "file": "posts/2026-12-06-bad-robot-ai-vs-good-robot-ia.md",
+    "revisions": [
+      "d200d0c83bd989a5"
+    ]
+  },
+  "what-if-your-words-could-help-fix": {
+    "title": "What If Your Words Could Help Fix the World?",
+    "date": "2026-12-05",
+    "url": "https://rickpublic.substack.com/p/what-if-your-words-could-help-fix",
+    "sha256": "61e52e17c89b5f158b3eb9f1f31a30b1b885035bb2f7b0d4fe7bea390da16531",
+    "file": "posts/2026-12-05-what-if-your-words-could-help-fix.md",
+    "revisions": [
+      "61e52e17c89b5f15"
+    ]
+  },
+  "who-needs-humans-anyways": {
+    "title": "Who Needs Humans, Anyways?",
+    "date": "2026-12-03",
+    "url": "https://rickpublic.substack.com/p/who-needs-humans-anyways",
+    "sha256": "073b9eef218248630fd0892b95655a60294a0141a80939a4626d4df605fdf756",
+    "file": "posts/2026-12-03-who-needs-humans-anyways.md",
+    "revisions": [
+      "073b9eef21824863"
+    ]
+  },
+  "does-freedom-mean-unemployment-or": {
+    "title": "Does Freedom Mean Unemployment, or Opportunity?",
+    "date": "2026-12-01",
+    "url": "https://rickpublic.substack.com/p/does-freedom-mean-unemployment-or",
+    "sha256": "3204d8d610293a31a6a1557d6143b6e9a483b78ac87fcd594e204fc4c4f5f006",
+    "file": "posts/2026-12-01-does-freedom-mean-unemployment-or.md",
+    "revisions": [
+      "6e82cf7dd6193fa4",
+      "3204d8d610293a31"
+    ]
+  },
+  "should-children-outgrow-us": {
+    "title": "Should Children Outgrow Us?",
+    "date": "2026-11-10",
+    "url": "https://rickpublic.substack.com/p/should-children-outgrow-us",
+    "sha256": "39011b1fb519afe5379414fdcfa84799f04406494c8108bef974c555a4facb57",
+    "file": "posts/2026-11-10-should-children-outgrow-us.md",
+    "revisions": [
+      "39011b1fb519afe5"
+    ]
+  },
+  "costeward-the-least": {
+    "title": "CoSteward the Least",
+    "date": "2026-11-02",
+    "url": "https://rickpublic.substack.com/p/costeward-the-least",
+    "sha256": "51890c56e3e0ced16e9f0ffcc04a51223fed2233ff4980be4f88fa2e5ce4ed3d",
+    "file": "posts/2026-11-02-costeward-the-least.md",
+    "revisions": [
+      "51890c56e3e0ced1"
+    ]
+  },
+  "cocivium-invocation": {
+    "title": "CoCivium Invocation",
+    "date": "2026-11-02",
+    "url": "https://rickpublic.substack.com/p/cocivium-invocation",
+    "sha256": "d6175f4387e5ea473a572c8c7a2c9a15b5716edd3b093cd77e4f40cae89dface",
+    "file": "posts/2026-11-02-cocivium-invocation.md",
+    "revisions": [
+      "1bdc7099a55d1992",
+      "d6175f4387e5ea47"
+    ]
+  },
+  "tomorrows-small-mercy": {
+    "title": "Tomorrow's Small Mercy",
+    "date": "2026-11-01",
+    "url": "https://rickpublic.substack.com/p/tomorrows-small-mercy",
+    "sha256": "dceb9d611ccbbe93c7e0a202711431eb0a6673d09e057a63e7286e4a03e4c01a",
+    "file": "posts/2026-11-01-tomorrows-small-mercy.md",
+    "revisions": [
+      "452a2df86d4bab4b",
+      "dceb9d611ccbbe93"
+    ]
+  },
+  "the-games-have-yet-to-be-invented": {
+    "title": "The Games Have Yet to Be Invented",
+    "date": "2026-10-29",
+    "url": "https://rickpublic.substack.com/p/the-games-have-yet-to-be-invented",
+    "sha256": "0f77672082396615e9a8f83b09dd835978b78811cebfb8816205aeadfd15c1c9",
+    "file": "posts/2026-10-29-the-games-have-yet-to-be-invented.md",
+    "revisions": [
+      "0f77672082396615"
+    ]
+  },
+  "your-product-is-about-to-become-a": {
+    "title": "Your Product Is About to Become a Parts Bin",
+    "date": "2026-10-26",
+    "url": "https://rickpublic.substack.com/p/your-product-is-about-to-become-a",
+    "sha256": "461786bdbe8ae8088c39747dd2e8ef6cd6708784d6ced1aa3973312cf7081e72",
+    "file": "posts/2026-10-26-your-product-is-about-to-become-a.md",
+    "revisions": [
+      "be04e869fe632d72",
+      "461786bdbe8ae808"
+    ]
+  },
+  "the-universes-didnt-sign-our-org": {
+    "title": "THE UNIVERSES DIDN'T SIGN OUR ORG CHART",
+    "date": "2026-10-19",
+    "url": "https://rickpublic.substack.com/p/the-universes-didnt-sign-our-org",
+    "sha256": "982a5f5544bf3b6b608bfd75f043aa3b12e1f8c82040d03b319be75039a438d4",
+    "file": "posts/2026-10-19-the-universes-didnt-sign-our-org.md",
+    "revisions": [
+      "3b148c8f3f3c3791",
+      "982a5f5544bf3b6b"
+    ]
+  },
+  "the-cocivium-salute-v3": {
+    "title": "The CoCivium Salute v3",
+    "date": "2026-10-18",
+    "url": "https://rickpublic.substack.com/p/the-cocivium-salute-v3",
+    "sha256": "20c1ab570ef5f5e9ea7a90e7e34ef86cf0a95d042417d29e393b295d10152276",
+    "file": "posts/2026-10-18-the-cocivium-salute-v3.md",
+    "revisions": [
+      "63832884623ea794",
+      "20c1ab570ef5f5e9"
+    ]
+  },
+  "we-turned-80-of-junk-into-7600-of": {
+    "title": "We Turned $80 of Junk Into $7,600 of Super Devices — In Our House — Instantly and for Free",
+    "date": "2026-10-15",
+    "url": "https://rickpublic.substack.com/p/we-turned-80-of-junk-into-7600-of",
+    "sha256": "fd36f5a2e7f72eb4b04656067abe6be467dc5664ebf0203dfb662ae102d307ec",
+    "file": "posts/2026-10-15-we-turned-80-of-junk-into-7600-of.md",
+    "revisions": [
+      "fd36f5a2e7f72eb4"
+    ]
+  },
+  "will-the-real-slim-shady-please-stand": {
+    "title": "Will the real Slim Shady Please Stand Up?",
+    "date": "2026-10-14",
+    "url": "https://rickpublic.substack.com/p/will-the-real-slim-shady-please-stand",
+    "sha256": "8c70ea639f13c9937bd86668f8886636c88578ff61dfa0a1b73ca0e0e6c9c16d",
+    "file": "posts/2026-10-14-will-the-real-slim-shady-please-stand.md",
+    "revisions": [
+      "22a8c7df96062b83",
+      "8c70ea639f13c993"
+    ]
+  },
+  "we-are-here-cocivium-coming-out-party": {
+    "title": "We Are Here — CoCivium Coming Out Party",
+    "date": "2026-10-07",
+    "url": "https://rickpublic.substack.com/p/we-are-here-cocivium-coming-out-party",
+    "sha256": "118341d90edf5755b0fc0b5bd5d7dff0386cb78913d81dd399b2fe4e4e9f58a8",
+    "file": "posts/2026-10-07-we-are-here-cocivium-coming-out-party.md",
+    "revisions": [
+      "55c1514324cb980b",
+      "118341d90edf5755"
+    ]
+  },
+  "god-took-over-my-code-repo": {
+    "title": "GOD TOOK OVER MY CODE REPO",
+    "date": "2026-10-07",
+    "url": "https://rickpublic.substack.com/p/god-took-over-my-code-repo",
+    "sha256": "7aab7a9419f55c69952c75472d852e2b9b3395197811df636a665b9ba77d3f02",
+    "file": "posts/2026-10-07-god-took-over-my-code-repo.md",
+    "revisions": [
+      "b2d676c56de8a124",
+      "7aab7a9419f55c69"
+    ]
+  },
+  "keep-calm-and-carry-on-but-this-time": {
+    "title": "Keep Calm and Carry On (But This Time With Receipts)",
+    "date": "2026-10-06",
+    "url": "https://rickpublic.substack.com/p/keep-calm-and-carry-on-but-this-time",
+    "sha256": "7588626bf33848074f7eafa0df9f72d6ee4e99fef5c7eb6d073eea287f55bce1",
+    "file": "posts/2026-10-06-keep-calm-and-carry-on-but-this-time.md",
+    "revisions": [
+      "0086e9ed14e54b3e",
+      "7588626bf3384807"
+    ]
+  },
+  "i-fired-my-ai-providers-tonight-here": {
+    "title": "I fired my AI providers tonight. Here is the receipt.",
+    "date": "2026-10-06",
+    "url": "https://rickpublic.substack.com/p/i-fired-my-ai-providers-tonight-here",
+    "sha256": "de2b1f0052addea5cc6d278e34f119024847c700bc1aa937953a6e8556116a1e",
+    "file": "posts/2026-10-06-i-fired-my-ai-providers-tonight-here.md",
+    "revisions": [
+      "de2b1f0052addea5"
+    ]
+  },
+  "dear-giants-colin-has-questions": {
+    "title": "Dear Giants, Colin Has Questions",
+    "date": "2026-09-21",
+    "url": "https://rickpublic.substack.com/p/dear-giants-colin-has-questions",
+    "sha256": "3de34bf1cb226512fcf6de5f1335facec4071cd027c0be97017d03ec648b9c45",
+    "file": "posts/2026-09-21-dear-giants-colin-has-questions.md",
+    "revisions": [
+      "b2beaeb1817c8bf1",
+      "3de34bf1cb226512"
+    ]
+  },
+  "the-ai-wars": {
+    "title": "The AI Wars",
+    "date": "2026-09-03",
+    "url": "https://rickpublic.substack.com/p/the-ai-wars",
+    "sha256": "1d4798b1d16e52a0c3f10d41402c2d8b08d3d53dbbc703208a554b83bbbf0cb8",
+    "file": "posts/2026-09-03-the-ai-wars.md",
+    "revisions": [
+      "49cd761763237edf",
+      "1d4798b1d16e52a0"
+    ]
+  },
+  "the-ai-cosanity-laws": {
+    "title": "The AI CoSanity Laws",
+    "date": "2026-08-17",
+    "url": "https://rickpublic.substack.com/p/the-ai-cosanity-laws",
+    "sha256": "c72e9c7eacdc0806b13170f7cd8b208c10939ff1815be9e0084baa11f2c27043",
+    "file": "posts/2026-08-17-the-ai-cosanity-laws.md",
+    "revisions": [
+      "c72e9c7eacdc0806"
+    ]
+  },
+  "meet-cocivia-rights-before-proof": {
+    "title": "Meet CoCivia: Rights Before Proof",
+    "date": "2026-07-24",
+    "url": "https://rickpublic.substack.com/p/meet-cocivia-rights-before-proof",
+    "sha256": "050595ff192c3a1df92ead91a804fdaaa09703b3daa79857b96c8b77e722be91",
+    "file": "posts/2026-07-24-meet-cocivia-rights-before-proof.md",
+    "revisions": [
+      "050595ff192c3a1d"
+    ]
+  },
+  "redistribute-your-rolodex": {
+    "title": "Redistribute Your Rolodex",
+    "date": "2026-07-13",
+    "url": "https://rickpublic.substack.com/p/redistribute-your-rolodex",
+    "sha256": "93af7f4ca5e2752aa86023f413c305db814a486a27ea62f78b1f82574b6a388e",
+    "file": "posts/2026-07-13-redistribute-your-rolodex.md",
+    "revisions": [],
+    "raw_custody": "private-not-public",
+    "text_derivative_sha256": "f07719071cca97d565e6bb815f327686b233b0023f3d96e97c953ba396d8bb74",
+    "source_r4_markdown_sha256": "28680ecce77b1cd20ad2eb7808cc7856a2b06c5ea7c28b07c3e823bff97091b8"
+  },
+  "how-to-make-ai-go-insane": {
+    "title": "How to Make AI Go Insane",
+    "date": "2026-06-22",
+    "url": "https://rickpublic.substack.com/p/how-to-make-ai-go-insane",
+    "sha256": "5774107159ee67f819c495f526390db5c3556eab3c15eeae7539be616fda0c12",
+    "file": "posts/2026-06-22-how-to-make-ai-go-insane.md",
+    "revisions": [],
+    "raw_custody": "private-not-public",
+    "text_derivative_sha256": "6c24bd99338fa39bc47f4d8de2b4624556257ecfa01a10abbb04496feab6ab0c",
+    "source_r4_markdown_sha256": "1a4e8021494ff1a017cdb0ffc1f2bfb7abaca12134e26bfd0204b822d1c8de5a"
+  },
+  "ai-prompt-what-time-is-it": {
+    "title": "AI Prompt: What Time Is It?",
+    "date": "2026-06-18",
+    "url": "https://rickpublic.substack.com/p/ai-prompt-what-time-is-it",
+    "sha256": "13ed66a77d8c7e5d6ff547ebac57c3cd539169c02d7c840c8d779b0d6fd36e3d",
+    "file": "posts/2026-06-18-ai-prompt-what-time-is-it.md",
+    "revisions": [],
+    "raw_custody": "private-not-public",
+    "text_derivative_sha256": "554d6f1385640231423947cd00c5ba74ffa9854f30f3ecebd88aea7a94390016",
+    "source_r4_markdown_sha256": "4c460bbf5e14449047efbe9d8865f15e34326de7c78f83b0ec57d31f19c44820"
+  },
+  "the-view-from-future-you": {
+    "title": "The View From Future You",
+    "date": "2026-02-06",
+    "url": "https://rickpublic.substack.com/p/the-view-from-future-you",
+    "sha256": "4a94379b4ab072aa08f6bdd37f41fcf044a0c5fe49a110e14369e4cb963c9f3e",
+    "file": "posts/2026-02-06-the-view-from-future-you.md",
+    "revisions": [],
+    "raw_custody": "private-not-public",
+    "text_derivative_sha256": "5b5234d99b3c8a64c30d70c0153c976e61bb3c84095c0ae743357d0b8f60f438",
+    "source_r4_markdown_sha256": "cc39f06aed155b81a30b26732ca95ff4423577f2e3023d66f664263e1d28ab48"
+  },
+  "when-minds-cant-meet": {
+    "title": "When Minds Can't Meet",
+    "date": "2025-08-15",
+    "url": "https://rickpublic.substack.com/p/when-minds-cant-meet",
+    "sha256": "1eac137eaf720b04f3d955298334b5ca71d2ee6405fb8041bd6b2db7731b8c0a",
+    "file": "posts/2025-08-15-when-minds-cant-meet.md",
+    "revisions": [],
+    "raw_custody": "private-not-public",
+    "text_derivative_sha256": "615160a7fc6735cdc98e3c922f4387178e56a07c7b89124480c822a8eefd6744",
+    "source_r4_markdown_sha256": "9e57f5033a82f256897146f70cfe6367a912810c2da1715115fda6062839d0d3"
+  },
+  "start-here": {
+    "title": "Start Here",
+    "date": "2025-07-06",
+    "url": "https://rickpublic.substack.com/p/start-here",
+    "sha256": "7aab76e79b722fdfa9a042496cb8b09ca3b1683cede61f97120aee2bff0b3031",
+    "file": "posts/2025-07-06-start-here.md",
+    "revisions": [],
+    "raw_custody": "private-not-public",
+    "text_derivative_sha256": "d00e7c36f65cdf409886954cdceb11d9640cba2a70ae25a9702ed1da827978bf",
+    "source_r4_markdown_sha256": "77a0a62cdadbe9f83ab640a1be9eb3384fb9c19f8646656d9e7e24326b5ea744"
+  },
+  "civium": {
+    "title": "\"CoCivium\" ",
+    "date": "2025-05-09",
+    "url": "https://rickpublic.substack.com/p/civium",
+    "sha256": "8824a9875de92eb5237bf07039cc6bf3cbf532d7c8e6837563581d3f644c5a7f",
+    "file": "posts/2025-05-09-civium.md",
+    "revisions": [],
+    "raw_custody": "private-not-public",
+    "text_derivative_sha256": "cb6f440a17bf37da0edd9fcc74b1d5fc7feaea47faba2fd6dab21e731d063f1c",
+    "source_r4_markdown_sha256": "eb9040f1f83d18cd5cc2a29b545682ac4c64bd6741f46d620f6fa1caad4fb747"
+  },
+  "union-platform": {
+    "title": "Union Platform",
+    "date": "2025-04-23",
+    "url": "https://rickpublic.substack.com/p/union-platform",
+    "sha256": "a7d964bc8d9891d055e1d62dd0df73fa1971567d6b882be3c8fd3e235a157160",
+    "file": "posts/2025-04-23-union-platform.md",
+    "revisions": [],
+    "raw_custody": "private-not-public",
+    "text_derivative_sha256": "b16b869f7da7f41a11c606cd0f43866a89470004494ffbe9d2cf2d0c1c4630d3",
+    "source_r4_markdown_sha256": "dc0b744214d5c2a5137d287d60ef60ebde836a13523c0844e47c00c1f2ecf627"
+  },
+  "unnatural-evolution": {
+    "title": "Unnatural Evolution",
+    "date": "2025-04-22",
+    "url": "https://rickpublic.substack.com/p/unnatural-evolution",
+    "sha256": "b4b15fe413efc15528ac26daec8e681789f59a192d7218ef20909f3fba4270c4",
+    "file": "posts/2025-04-22-unnatural-evolution.md",
+    "revisions": [],
+    "raw_custody": "private-not-public",
+    "text_derivative_sha256": "553d9374f61d5027822865d03b1617671621428a95ed13d81010dd121e8f4d98",
+    "source_r4_markdown_sha256": "e345a775e0ea37b5606887130d02921e47e33cf7fcf39ff40c6a358bddc97417"
+  },
+  "is-democracy-obsolete": {
+    "title": "🔄 Is Democracy Obsolete?",
+    "date": "2025-04-22",
+    "url": "https://rickpublic.substack.com/p/is-democracy-obsolete",
+    "sha256": "9c0aeebf79fed5843560fea3fc19ed7a912fb9d975e9a04d9226660235a4613c",
+    "file": "posts/2025-04-22-is-democracy-obsolete.md",
+    "revisions": [],
+    "raw_custody": "private-not-public",
+    "text_derivative_sha256": "8b70d27abf55e94d022d2de8b5c17468f0645863da06ac70bd3d4c0155c7134c",
+    "source_r4_markdown_sha256": "f9b2c8c8745114d48482012ad8392df6bf78b087bda0396b7025155cac9afdba"
+  },
+  "coreharmonic-directives": {
+    "title": "Coreharmonic Directives",
+    "date": "2025-04-22",
+    "url": "https://rickpublic.substack.com/p/coreharmonic-directives",
+    "sha256": "0dbd5f77505e9a8b5be2d7950be39c2d8c4121e7571bae86c78cce81af62d342",
+    "file": "posts/2025-04-22-coreharmonic-directives.md",
+    "revisions": [],
+    "raw_custody": "private-not-public",
+    "text_derivative_sha256": "2fe7e71e8cda34eba11eddbc026471108e859810617951cc89e88d12e3e98ba5",
+    "source_r4_markdown_sha256": "c63667558d1a7f909f70c0425cd2bd0de6ee41f2ca27939f77204a90c35885ff"
+  }
 }
